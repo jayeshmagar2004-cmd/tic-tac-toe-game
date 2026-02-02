@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="tic-tac-toe.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tic Tac Toe</h1>
+        
+        <div class="mode-selector">
+            <h2>Select Game Mode:</h2>
+            <button class="mode-btn" onclick="setGameMode('pvp')">Player vs Player</button>
+            <button class="mode-btn" onclick="setGameMode('pva')">Player vs AI</button>
+        </div>
+
+        <div id="gameContainer" style="display: none;">
+            <div class="game-info">
+                <p id="status">Current Player: <span id="currentPlayer">X</span></p>
+                <p id="gameMode"></p>
+            </div>
+
+            <div class="game-board">
+                <div class="cell" onclick="handleCellClick(0)"></div>
+                <div class="cell" onclick="handleCellClick(1)"></div>
+                <div class="cell" onclick="handleCellClick(2)"></div>
+                <div class="cell" onclick="handleCellClick(3)"></div>
+                <div class="cell" onclick="handleCellClick(4)"></div>
+                <div class="cell" onclick="handleCellClick(5)"></div>
+                <div class="cell" onclick="handleCellClick(6)"></div>
+                <div class="cell" onclick="handleCellClick(7)"></div>
+                <div class="cell" onclick="handleCellClick(8)"></div>
+            </div>
+
+            <div class="game-result">
+                <p id="result"></p>
+            </div>
+
+            <div class="button-group">
+                <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+                <button class="reset-btn" onclick="changeMode()">Change Mode</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="tic-tac-toe.js"></script>
+</body>
+</html>
